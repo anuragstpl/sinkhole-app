@@ -1,0 +1,20 @@
+12-30 11:08:30.232  1497  1545 I Ads     : Parental control value is stale. Refreshing.
+12-30 11:08:30.239  1497  1545 W Ads     : Play store is not installed or the service for parental controls is not available.
+12-30 11:08:30.241  1497  1545 I Ads     : Initialized AdMob in container 23.18.18 (190800-535401451)
+12-30 11:08:31.188  1132  2286 I IPCThreadState: oneway function results for code 2 on binder at 0x745a286f39d0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-30 11:08:31.354  1065  1399 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-30 11:08:31.354  1065  1399 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-30 11:08:31.361  1458  3866 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+12-30 11:08:31.895  3953  3953 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+12-30 11:08:33.266  3733  4226 I Ads     : This request is sent from a test device.
+12-30 11:08:33.329  3733  4281 W Ads     : Invoke Firebase method getInstance error.
+12-30 11:08:33.329  3733  4281 W Ads     : The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+12-30 11:08:33.352  3733  4226 I Ads     : This request is sent from a test device.
+12-30 11:08:33.359  3733  4226 I Ads     : This request is sent from a test device.
+12-30 11:08:33.932  3733  4349 W agstpl.sinkhole: Long monitor contention with owner gads-26 (4350) at void com.google.android.gms.internal.ads.zzaxj.zza()(com.google.android.gms:play-services-ads@@24.4.0:33) waiters=0 in void com.google.android.gms.internal.ads.zzaxj.zza() for 492ms
+12-30 11:08:33.932  3733  4348 W agstpl.sinkhole: Long monitor contention with owner gads-26 (4350) at void com.google.android.gms.internal.ads.zzaxj.zza()(com.google.android.gms:play-services-ads@@24.4.0:33) waiters=1 in void com.google.android.gms.internal.ads.zzaxj.zza() for 492ms
+12-30 11:08:34.024  1458  2490 E IPCThreadState: Binder transaction failure: 200264/29189/-22
+12-30 11:08:34.027  1458  2490 E IPCThreadState: Binder transaction failure: 200279/29189/-22
+12-30 11:08:34.103  1458  2490 E IPCThreadState: Binder transaction failure: 201319/29189/-22
+12-30 11:08:34.619  1458  3638 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 37 [CONTEXT service_id=218 ]
+12-30 11:08:34.620  1458  3638 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 409 uptime_millis: 409 exec_start_elapsed_seconds: 37 [CONTEXT service_id=218 ]

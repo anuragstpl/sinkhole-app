@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.anuragstpl.sinkhole/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.anuragstpl.sinkhole/.MainActivity
+TotalTime: 1427
+WaitTime: 1441
+Complete
