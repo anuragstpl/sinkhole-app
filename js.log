@@ -1,0 +1,5 @@
+"{\"banner\":\"64px\",\"top\":\"48.761906px\",\"text\":\"0\\nSinkhole\\nCity\\n\\nSwallow the town before the clock runs out.\",\"gl\":true}"
+"{\"size\":2,\"pct\":2,\"eaten\":10}"
+"1:10\nSIZE\n2\nDrag anywhere to move the hole\nNot quite!\n\n2% of the town \u00b7 10 things \u00b7 size 2\n\n+6\ncoins\n\nDouble coins\nTry again\nUpgrades\nMenu"
+"Upgrades\n6\nBigger start\nStart each round a size bigger\n150\nFaster hole\nMove 8% faster\n80\nMore time\nFive more seconds a round\n60\n\nCoins come from every round: more for what you swallow and for stars."
+{"canDouble": true, "coins": 6, "level": 1, "stars": 0, "starsByLevel": [0], "swallowed": 10, "upgrades": [{"have": 0, "max": 3, "price": 150, "what": "size"}, {"have": 0, "max": 5, "price": 80, "what": "speed"}, {"have": 0, "max": 6, "price": 60, "what": "time"}]}
