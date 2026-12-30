@@ -1,0 +1,28 @@
+Sinkhole City is a quick arcade game. You are a hole in the ground. Drag anywhere to steer it round a busy toy town and swallow whatever fits: bins, benches and bikes first, then cars, trees, buses and whole buildings as you grow.
+
+HOW IT WORKS
+• Drag anywhere on the screen to move the hole
+• Anything smaller than the hole falls in
+• Every bite makes the hole a little bigger
+• Swallow things in quick succession for a combo
+• Eat as much of the town as you can before the timer runs out
+
+STARS AND TOWNS
+• Three star goals in every town, from a good start to a clean sweep
+• Swallow enough of a town to open the next one
+• Main Street, the Old Bazaar, the Green Suburbs, Harbour Town and Downtown
+• Each town is busier, with bigger buildings and a landmark in the middle
+
+COINS AND UPGRADES
+• Earn coins for everything you swallow and for every star
+• Start each round a size bigger
+• Move faster round the streets
+• Get more time on the clock
+
+FREE, FAIR ADS
+• Free to play, with no in-app purchases
+• A small banner on menu screens only, never while you play
+• Watch an optional video to double a round's coins
+• An occasional full-screen ad between rounds, never in the first three
+
+Rounds of a minute or two. No account and no sign-up. Works offline. Your progress stays on your phone.
